@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "check": "node tests/browser_check.mjs" },
+  "devDependencies": { "playwright-core": "^1.55.0" }
+}

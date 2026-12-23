@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smoke Line: a 90-second booth puzzle</title>
+<meta name="description" content="Place your smokes, cut every sightline, send the squad. A 90-second booth mini game.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4.5' fill='%23dfe9f2'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><span class="k">Round</span><b id="round">-</b></div>
+  <div class="clock"><span class="k">Clock</span><b id="clock">90</b></div>
+  <div><span class="k">Score</span><b id="score">0</b></div>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="board" aria-label="Map. Tap to place a smoke, drag to move it, tap it to remove it."></canvas>
+    <section id="intro" class="card">
+      <h1>Smoke Line</h1>
+      <p>Red watchers cover the route. Drop your smokes (never inside a watcher's ring) so nobody can see it, then send five runners. <strong>Every angle you leave open costs one runner.</strong></p>
+      <p class="small">Three rounds, one 90-second clock.</p>
+      <button id="start" disabled>Loading Python…</button>
+      <ol id="top-intro" class="top"></ol>
+    </section>
+    <section id="end" class="card" hidden>
+      <h2>Final score <b id="final">0</b></h2>
+      <p id="kept"></p>
+      <form id="sign"><input id="initials" maxlength="3" autocomplete="off" aria-label="Your initials" placeholder="YOU"><button>Save</button></form>
+      <ol id="top-end" class="top"></ol>
+      <button id="again">Next player</button>
+    </section>
+  </div>
+</main>
+<footer>
+  <p id="hint" role="status">Tap the map to drop a smoke.</p>
+  <div class="row">
+    <button id="reveal" hidden>Show a clean setup</button>
+    <button id="go" disabled>Send the squad</button>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
