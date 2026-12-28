@@ -61,9 +61,8 @@ Open http://localhost:8765/.
 
 ## Tools and AI use
 
-The game was designed and written by Claude Code (Anthropic), an AI coding agent,
-working for ReSeorch.AI. Five concepts were compared by five separate AI judges
-and this one was chosen. JetBrains' part is described in `AI_SHOWCASE.md`, and
+Smoke Line is a game by ReSeorch.AI. AI coding tools, including Claude Code, were
+used in production. JetBrains' part is described in `AI_SHOWCASE.md`, and
 only what is written there was done. Junie and JetBrains AI were not used.
 
 Original names, art and maps. No Riot Games assets or data, no GRID data. Not
